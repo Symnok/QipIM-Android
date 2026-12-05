@@ -1,0 +1,111 @@
+QipIM — licensing
+===================
+
+QipIM
+Copyright (C) 2026 Symnok
+https://github.com/Symnok/QipIM-Android
+
+This program is free software: you can redistribute it and/or modify it under the terms of the
+GNU General Public License version 3 as published by the Free Software Foundation, with the
+additional terms in section 2 below.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without
+even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+General Public License for more details.
+
+The full text of the GNU General Public License version 3 is in the file COPYING. It is also at
+https://www.gnu.org/licenses/gpl-3.0.html.
+
+
+1. What this license covers
+---------------------------
+
+QipIM's own code is licensed under the GPLv3 only. This covers everything written for QipIM: the
+Java code under app/src/*/java/io/github/symnok/qipim/**, the QipIM resources (layouts, drawables,
+strings), the build scripts and the documentation.
+
+This explicitly includes the voice-call code, for Jabber (Jingle) and for OSCAR/ICQ:
+
+- app/src/main/java/io/github/symnok/qipim/core/Calls.java
+- app/src/main/java/io/github/symnok/qipim/core/IcqCalls.java
+- app/src/main/java/io/github/symnok/qipim/core/Jingle.java
+- app/src/voice/java/io/github/symnok/qipim/call/ (CallCenter, CallActionReceiver, WebRtc,
+  WebRtcMedia)
+- app/src/lite/java/io/github/symnok/qipim/call/CallCenter.java
+
+Each of these files carries its own GPLv3 notice. Copying any of this code into another program
+makes that program a work based on QipIM, covered by this license and its additional terms.
+
+
+2. Additional terms (GNU GPL version 3, section 7)
+--------------------------------------------------
+
+These terms are added under section 7 of the GPLv3. They apply to every copy of QipIM and to every
+work based on it ("modified version") that you convey.
+
+a) Attribution (section 7(b)). You must keep the following author attribution, unchanged and
+   legible:
+
+       Based on QipIM by Symnok - https://github.com/Symnok/QipIM-Android
+
+   It must appear in the program's "About" screen, or in the equivalent place where the program
+   shows its name, version and legal notices to the user. It must also appear in the README or
+   main documentation that comes with the source code. Under section 5(d) of the GPLv3, an
+   interactive modified version must show this notice with its Appropriate Legal Notices.
+
+b) Marking modified versions (section 7(c)). A modified version must be marked as different from
+   the original. It must not be presented as QipIM or as made by Symnok. It must use its own name
+   (not "QipIM" alone or "QipIM" with a version number) and its own Android application ID (not
+   io.github.symnok.qipim). The attribution in a) is not a claim that Symnok made or endorses
+   the modified version.
+
+c) Names (section 7(e)). This license grants no rights to use the name "QipIM" or the name
+   "Symnok" as a trademark, except as needed to give the attribution in a) and to describe the
+   origin of the work truthfully.
+
+Section 7 of the GPLv3 does not allow anyone who receives QipIM to remove these terms from it.
+
+
+3. What this means for forks
+----------------------------
+
+This summary does not replace the license text.
+
+- You may use, change and share QipIM, and you may charge money for copies.
+- If you distribute an app built from QipIM, you must license the whole app under the GPLv3,
+  with the terms in section 2 above. You must give everyone who gets the app the complete
+  corresponding source code: all of it, including any licensing, activation or payment code.
+  Everyone who gets it may share and change it in turn.
+- You may not add further restrictions. A closed-source or key-locked app built on QipIM's code
+  breaks this license.
+- You must keep the attribution "Based on QipIM by Symnok -
+  https://github.com/Symnok/QipIM-Android" in the About screen and in the README.
+- You must use your own app name and application ID.
+
+
+4. Third-party components
+-------------------------
+
+These keep their own licenses, all compatible with the GPLv3:
+
+- app/libs/support-v4-qip.jar: Android Support Library v4 classes, © The Android Open Source
+  Project, Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
+- app/src/main/java/com/slidinglayer/: SlidingLayer widget (originally by 6Wunderkinder),
+  Apache License 2.0.
+- app/src/main/java/biz/source_code/base64Coder/: Base64Coder by Christian d'Heureuse,
+  www.source-code.biz, available under several licenses including the Apache License 2.0.
+- app/src/main/java/com/seppius/i18n/plurals/: plural-rules helper library (Seppius), under its
+  own license.
+- OMEMO for Jabber (since build 63) uses libsignal-protocol-java 2.8.1 and curve25519-java 0.5.0
+  (© Open Whisper Systems / Signal, GNU General Public License v3) and protobuf-javalite 3.10.0
+  (© Google, BSD 3-Clause), fetched by Gradle from Maven Central. QipIM's OMEMO code
+  (core/Omemo.java, core/OmemoStore.java, ui/OmemoUi.java) is its own.
+- app/src/main/java/io/github/symnok/qipim/crypto/ (Passphrase Encryption: Argon2id, Blake2b,
+  ChaCha20-Poly1305 and the message scheme) comes from Symnok's JasmineIM fork, where Symnok wrote
+  it for the same scheme (compatible with SimpleOKM and Komet).
+- Smileys: Copyright © Aiwan, Kolobok Smileys (http://www.kolobok.us).
+- X-status pictures: Noto Emoji © Google, Apache License 2.0
+  (https://github.com/googlefonts/noto-emoji).
+- Protocol behaviour (file transfer, avatars, login, network presets) follows Jasmine IM and the
+  Miranda KICQ plugin as references. QipIM re-implements it. What matches them are protocol
+  values (packet layouts, constants, server addresses), not their source code.
