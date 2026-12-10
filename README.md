@@ -10,7 +10,10 @@ OSCAR-only protocol core that runs on 64-bit Android.
 > `io.github.symnok.qipim`, so it can sit next to an original QIP install.
 
 > QipIM for Android is the sister of [QipIM for Windows](https://github.com/Symnok/QipIM) (a QIP 2005 look-alike
-> whose network core was ported from this app); both show to other clients as QipIM (client capability `QipIM`; QipIM for Android sent `QipReborn` before build 51).
+> whose network core was ported from this app); both show to other clients as QipIM (client capability `QipIM`;) 
+> QipIM uses layout elements of the original QIP Mobile (the placement of graphical elements, the names of buttons and icons) to stay as close to the original as possible.
+> The user interface is based on QIP Mobile code; the OSCAR protocol implementation is new.
+> The X-status icons have been replaced with open-source ones.
 
 ## Renamed from qip2026 (build 20)
 
