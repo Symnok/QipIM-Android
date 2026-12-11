@@ -399,3 +399,6 @@ Stage 2 (Android 10+ with the original core):
   original APK.
 - Other strings in the UI still say "QIP" (about screen, QIP-account screens). Those screens go away or get
   reworded in stage 3.
+
+## Source code:
+  https://github.com/Symnok/JasmineNG
